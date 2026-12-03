@@ -19,10 +19,10 @@ and tell me which accounts to contact first and why.
 
 ## Gather
 
-1. get_trial_radar with lens="startingSoon" and perPage=50.
-   If get_trial_radar is not available, or answers that it is part of the Life Sciences pack, say this workflow needs
+1. get_trial_feed with lens="startingSoon" and perPage=50.
+   If get_trial_feed is not available, or answers that it is part of the Life Sciences pack, say this workflow needs
    the Life Sciences pack and stop.
-2. get_trial_radar with lens="completingSoon" and perPage=50.
+2. get_trial_feed with lens="completingSoon" and perPage=50.
 3. For the 5-8 accounts with the strongest trials (later phase, larger enrollment, nearer date, several trials):
    - get_clinical_trials with trialId and includeDetails=true on the lead trial, for sponsors, sites and the point of contact.
    - get_contacts with accountId, for the people who run trials (clinical operations, R&D, medical affairs, procurement).
@@ -37,7 +37,7 @@ Evidence rules:
   is missing from get_contacts, search get_signals and get_company_news for the title and for recent leadership changes, name the person
   from that source with its date, and mark them "not yet a tracked contact". Never report a role as vacant or a person as unknown
   only because the contact search came back empty.
-- Give every date as the registry reports it and mark estimated dates as estimates. Cite the registry ID (NCT or EU CT number).
+- Give every date as the registry reports it and mark estimated dates as estimates. Cite the registry ID (NCT, EU CT or ISRCTN number).
 
 ## Deliver
 

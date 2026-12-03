@@ -58,7 +58,7 @@ on intent, not exact wording.
 | `territory_review` | to prioritise a whole book of accounts | territory, my accounts, where to focus, tiering |
 | `earnings_deep_dive` | management's own words over several quarters | earnings, what did the CEO say, filings, guidance, 10-K |
 | `hiring_signals_analysis` | what job postings reveal | hiring, job postings, who are they hiring, headcount |
-| `trial_watch` | trials starting or completing soon across their accounts (Life Sciences pack) | clinical trials, trial radar, trials starting soon, trial readouts |
+| `trial_watch` | trials starting or completing soon across their accounts (Life Sciences pack) | clinical trials, trial feed, trials starting soon, trial readouts |
 
 Rules:
 - A bare company name (`/salesmotion Honeywell`) means `account_brief`. After
