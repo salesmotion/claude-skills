@@ -37,6 +37,9 @@ Evidence rules:
   is missing from get_contacts, search get_signals and get_company_news for the title and for recent leadership changes, name the person
   from that source with its date, and mark them "not yet a tracked contact". Never report a role as vacant or a person as unknown
   only because the contact search came back empty.
+- Email addresses only from get_contact. Never build one from a name pattern, an email-format website or a guess; write
+  "No email in Salesmotion" and offer a lookup instead (look_up_contact_details, by contactIds or by companyId with
+  titleQuery for people who are not tracked; only once the user says yes).
 - Give every date as the registry reports it and mark estimated dates as estimates. Cite the registry ID (NCT, EU CT or ISRCTN number).
 
 ## Deliver

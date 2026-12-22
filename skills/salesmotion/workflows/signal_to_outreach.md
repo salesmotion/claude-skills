@@ -20,6 +20,8 @@ Draft an email to the best contact at <the company the user named>, anchored to 
 
 ## Gather
 
+0. get_prospecting_setup — what your company sells, personas, approved case studies, writing guidelines and the
+   rep's signature. Write within it; if it is not available or empty, go on without it.
 1. account_insights with query="<the company the user named>" — the value section gives you the three whys and
    value hypotheses, which are the raw material for a relevant message.
 account_insights prints the account's Account ID on its first line; pass it as accountId to get_signals and get_contacts.
@@ -49,6 +51,7 @@ Rules that decide whether this gets a reply:
 - Make the ask small and specific. A soft question outperforms a demo request cold.
 - Write like a knowledgeable peer, not a vendor. No buzzwords, no stat dumps, no flattery.
 - Never fabricate a customer, number, or result. If you have no proof point, leave it out.
+- The recipient's email only from get_contact. If there is none, write "No email in Salesmotion"; never build one from a name pattern.
 
 ## Deliver
 
